@@ -84,7 +84,7 @@
 }
 .flex-sect{
     background-color:#fafafa;
-    padding:100px 0;
+    padding:50px 0;
     font-family:Helvetica, serif;
 }
 .flex-title{
@@ -261,4 +261,11 @@
 #Help{
 	height: 160px;
 	width: 300px;
+}
+.graph-view {
+    border: 0px;
+    width: 671px;
+    height: 748px;
+    margin: 0 auto;
+    display: block;
 }
